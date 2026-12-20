@@ -2,8 +2,6 @@
 
 <img src="./assets/hero-banner.jpg" alt="Software Engineering to AI Engineering — Exaucé SASTRE" width="100%" />
 
-<br />
-
 # Exaucé Esénam Israël SASTRE
 
 **Software Engineer → AI Engineer**  
