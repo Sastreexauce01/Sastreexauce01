@@ -21,6 +21,8 @@ Cotonou, Bénin · Master 1 Intelligence Artificielle @ IFRI
 
 ### Du Software Engineering à l'Ingénierie IA
 
+<img align="right" src="./assets/portrait.jpg" alt="Exaucé Esénam Israël SASTRE" width="215" />
+
 Développeur Full-Stack habitué à concevoir et déployer des produits web et mobiles en production (**13+ projets en ligne**), je suis en transition active vers l'**Ingénierie IA**.
 
 Mon objectif : **relier la recherche et les modèles d'IA à des produits concrets, fiables et scalables** — du traitement de données et de l'entraînement de modèles jusqu'au déploiement d'APIs, d'agents intelligents et d'applications utilisateurs.
@@ -29,6 +31,8 @@ Mon objectif : **relier la recherche et les modèles d'IA à des produits concre
 - Développeur Full-Stack chez **REDANT** et **SELYS Africa**
 - Focus actuel : **ML, Deep Learning, NLP / LLMs, Computer Vision & AI Engineering en production**
 - Ouvert aux collaborations, stages/missions **AI Engineer** et projets ambitieux — [exaucesastre.pro](https://exaucesastre.pro)
+
+<br clear="right" />
 
 ---
 
